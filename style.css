@@ -1,0 +1,117 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+li{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style-type: none;
+    font-size: 70px;
+    font-weight: bold;
+    display: flex;
+    width: 300px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid white;
+}
+/*CSS For home*/
+.home{
+    background-color: rgb(117, 77, 77);
+    color: white;
+    
+}
+.home:hover{
+    border: 2px solid black;
+    color: black;
+}
+body:has(.home:hover){
+    background-image: linear-gradient(rgb(158, 103, 103),black);
+}
+
+
+
+/*CSS For Gallery*/
+
+.gallery{
+    color: white;
+    background-color: rgb(96, 81, 62);
+}
+.gallery:hover{
+    color: black;
+    border: 2px solid black;
+}
+body:has(.gallery:hover)
+{
+    background-image: linear-gradient(rgb(144, 122, 95),black);
+}
+
+/*CSS For Contact*/
+.contact{
+    color: white;
+    background-color: 	#8e4d41;
+}
+.contact:hover{
+    border: 2px solid black;
+    color: black;
+}
+body:has(.contact:hover){
+    background-image: linear-gradient(#cc6c5c,black);
+}
+
+
+
+/*CSS For About*/
+.about{
+    color: white;
+    background-color: 	#175456;
+}
+.about:hover{
+    border: 2px solid black;
+    color: black;
+}
+body:has(.about:hover){
+    background-image: linear-gradient(#217b7e,black);
+}
+
+
+/*CSS For Help*/
+.help{
+    color: white;
+    background-color: 	#2f3c54;
+}
+.help:hover{
+    border: 2px solid black;
+    color: black;
+}
+body:has(.help:hover){
+    background-image: linear-gradient(#3e5172,black);
+}
+
+/*CSS For Report*/
+.report{
+    color: white;
+    background-color: 	#d39b87;
+}
+.report:hover{
+    border: 2px solid black;
+    color: black;
+}
+body:has(.report:hover){
+    background-image: linear-gradient(#f9b49b,black);
+}
